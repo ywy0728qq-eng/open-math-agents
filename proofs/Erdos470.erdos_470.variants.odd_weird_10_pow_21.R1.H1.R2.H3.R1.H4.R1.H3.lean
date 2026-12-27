@@ -6300,5 +6300,5 @@ theorem OMA.solution : OMA.R_Erdos470_erdos_470_variants_odd_weird_10_pow_21_R1_
   have hfit : TailFits 9 ((11, n.factorization 11) :: (r, n.factorization r) :: (s, n.factorization s) :: (t, n.factorization t) :: tail.map (fun p => (p, n.factorization p))) :=
     decode_tailFits ho _ 9 hpair1 hsub hloL
   have hlen : ((11, n.factorization 11) :: (r, n.factorization r) :: (s, n.factorization s) :: (t, n.factorization t) :: tail.map (fun p => (p, n.factorization p))).length = 8 := by
-    have h := primeCoordinates_length n; rw [hc, hsh] at h; simp at h; omega
-  exact k7_apply hn ha hprim hn0 (by rw [hsh]; rfl) hfit hlen (by omega : 11 < 13) (sliceRoots _ he1 he21)
+    have h := primeCoordinates_length n; rw [hsh, List.length_cons, hc] at h; omega
+  exact k7_apply hn ha hprim hn0 (by rw [hsh]; rfl) hfit hlen (by decide : 11 < 13) (sliceRoots _ he1 he21)
