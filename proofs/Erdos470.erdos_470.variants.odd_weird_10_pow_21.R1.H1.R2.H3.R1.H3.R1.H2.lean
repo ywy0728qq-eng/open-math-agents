@@ -7150,5 +7150,5 @@ theorem OMA.solution : OMA.R_Erdos470_erdos_470_variants_odd_weird_10_pow_21_R1_
   have hfit : TailFits 7 ((7, n.factorization 7) :: (r, n.factorization r) :: ps.map (fun p => (p, n.factorization p))) :=
     decode_tailFits ho _ 7 hpair1 hsub hloL
   have hlen : ((7, n.factorization 7) :: (r, n.factorization r) :: ps.map (fun p => (p, n.factorization p))).length = 7 := by
-    have h := primeCoordinates_length n; rw [hc, hsh] at h; simp at h; omega
-  exact k7_apply hn ha hprim hn0 (by rw [hsh]; rfl) hfit hlen (by omega : 7 < 9) (sliceRoots _ he1 he26)
+    have h := primeCoordinates_length n; rw [hsh, List.length_cons, hc] at h; omega
+  exact k7_apply hn ha hprim hn0 (by rw [hsh]; rfl) hfit hlen (by decide : 7 < 9) (sliceRoots _ he1 he26)
