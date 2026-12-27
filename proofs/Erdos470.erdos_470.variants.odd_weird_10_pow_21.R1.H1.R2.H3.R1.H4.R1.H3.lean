@@ -6035,14 +6035,65 @@ private theorem endExponents {fs : Coordinates} {q E P r : ℕ}
 
 
 
+private abbrev p347 : Coordinates := [(3,1),(7,5)]
+private abbrev p348 : Coordinates := [(3,1),(7,6)]
+private abbrev p349 : Coordinates := [(3,1),(7,7)]
+private abbrev p350 : Coordinates := [(3,1),(7,8)]
+private abbrev p351 : Coordinates := [(3,1),(7,9)]
+private abbrev p352 : Coordinates := [(3,1),(7,10)]
+private abbrev p353 : Coordinates := [(3,1),(7,11)]
+private abbrev p354 : Coordinates := [(3,1),(7,12)]
+private abbrev p355 : Coordinates := [(3,1),(7,13)]
+private abbrev p356 : Coordinates := [(3,1),(7,14)]
 private abbrev p357 : Coordinates := [(3,1)]
+private abbrev p448 : Coordinates := [(3,2),(7,1)]
+private abbrev p449 : Coordinates := [(3,2),(7,1),(11,1)]
 private abbrev p473 : Coordinates := [(3,2)]
 private abbrev p474 : Coordinates := [(3,3)]
+private abbrev p612 : Coordinates := [(3,3),(11,1)]
+private abbrev p613 : Coordinates := [(3,3),(11,2)]
+private abbrev p614 : Coordinates := [(3,3),(11,3)]
+private abbrev p615 : Coordinates := [(3,3),(11,4)]
+private abbrev p616 : Coordinates := [(3,3),(11,5)]
+private abbrev p617 : Coordinates := [(3,3),(11,6)]
+private abbrev p618 : Coordinates := [(3,3),(11,7)]
+private abbrev p619 : Coordinates := [(3,3),(11,8)]
+private abbrev p620 : Coordinates := [(3,3),(11,9)]
+private abbrev p621 : Coordinates := [(3,3),(11,10)]
 private abbrev p622 : Coordinates := [(3,4)]
+private abbrev p670 : Coordinates := [(3,4),(7,4)]
+private abbrev p671 : Coordinates := [(3,4),(7,5)]
+private abbrev p672 : Coordinates := [(3,4),(7,6)]
+private abbrev p673 : Coordinates := [(3,4),(7,7)]
+private abbrev p674 : Coordinates := [(3,4),(7,8)]
+private abbrev p675 : Coordinates := [(3,4),(7,9)]
+private abbrev p676 : Coordinates := [(3,4),(7,10)]
+private abbrev p677 : Coordinates := [(3,4),(7,11)]
+private abbrev p678 : Coordinates := [(3,4),(7,12)]
 private abbrev p679 : Coordinates := [(3,5)]
+private abbrev p683 : Coordinates := [(3,5),(7,4)]
+private abbrev p684 : Coordinates := [(3,5),(7,5)]
+private abbrev p685 : Coordinates := [(3,5),(7,6)]
+private abbrev p686 : Coordinates := [(3,5),(7,7)]
+private abbrev p687 : Coordinates := [(3,5),(7,8)]
+private abbrev p688 : Coordinates := [(3,5),(7,9)]
+private abbrev p689 : Coordinates := [(3,5),(7,10)]
+private abbrev p690 : Coordinates := [(3,5),(7,11)]
+private abbrev p691 : Coordinates := [(3,5),(7,12)]
 private abbrev p692 : Coordinates := [(3,6)]
+private abbrev p693 : Coordinates := [(3,6),(7,1)]
 private abbrev p749 : Coordinates := [(3,7)]
 private abbrev p761 : Coordinates := [(3,8)]
+private abbrev p762 : Coordinates := [(3,8),(7,1)]
+private abbrev p763 : Coordinates := [(3,8),(7,2)]
+private abbrev p764 : Coordinates := [(3,8),(7,3)]
+private abbrev p765 : Coordinates := [(3,8),(7,4)]
+private abbrev p766 : Coordinates := [(3,8),(7,5)]
+private abbrev p767 : Coordinates := [(3,8),(7,6)]
+private abbrev p768 : Coordinates := [(3,8),(7,7)]
+private abbrev p769 : Coordinates := [(3,8),(7,8)]
+private abbrev p770 : Coordinates := [(3,8),(7,9)]
+private abbrev p771 : Coordinates := [(3,8),(7,10)]
 private abbrev p772 : Coordinates := [(3,9)]
 private abbrev p773 : Coordinates := [(3,10)]
 private abbrev p774 : Coordinates := [(3,11)]
@@ -6056,39 +6107,80 @@ private abbrev p781 : Coordinates := [(3,18)]
 private abbrev p782 : Coordinates := [(3,19)]
 private abbrev p783 : Coordinates := [(3,20)]
 private abbrev p784 : Coordinates := [(3,21)]
+private abbrev p785 : Coordinates := [(3,22)]
+private abbrev p786 : Coordinates := [(3,23)]
+private abbrev p787 : Coordinates := [(3,24)]
+private abbrev p788 : Coordinates := [(3,25)]
+private abbrev p789 : Coordinates := [(3,26)]
+
+private abbrev blocks100 : List Block :=
+  [(7,p347,9,CaseBound), (7,p348,9,CaseBound), (7,p349,9,CaseBound), (7,p350,9,CaseBound), (7,p351,9,CaseBound), (7,p352,9,CaseBound), (7,p353,9,CaseBound), (7,p354,9,CaseBound), (7,p355,9,CaseBound), (7,p356,9,CaseBound), (8,p357,9,13), (8,p357,13,17), (8,p357,17,CaseBound), (7,p448,9,11), (6,p449,13,19)]
 
 private theorem group100 : BlocksClosed CaseBound blocks100 :=
   blocksF9_sound (K := 8192) (lg := 16) (by decide +kernel)
 
+private abbrev blocks127 : List Block :=
+  [(8,p473,9,13), (8,p473,13,17), (8,p473,17,CaseBound), (8,p474,5,7), (8,p474,9,11)]
+
 private theorem group127 : BlocksClosed CaseBound blocks127 :=
   blocksF9_sound (K := 8192) (lg := 16) (by decide +kernel)
+
+private abbrev blocks142 : List Block :=
+  [(7,p612,13,CaseBound)]
 
 private theorem group142 : BlocksClosed CaseBound blocks142 :=
   blocksF9_sound (K := 8192) (lg := 16) (by decide +kernel)
 
+private abbrev blocks143 : List Block :=
+  [(7,p613,13,CaseBound), (7,p614,13,CaseBound), (7,p615,13,CaseBound), (7,p616,13,CaseBound), (7,p617,13,CaseBound), (7,p618,13,CaseBound), (7,p619,13,CaseBound), (7,p620,13,CaseBound), (7,p621,13,CaseBound), (8,p474,13,17), (8,p474,17,CaseBound)]
+
 private theorem group143 : BlocksClosed CaseBound blocks143 :=
   blocksF9_sound (K := 8192) (lg := 16) (by decide +kernel)
+
+private abbrev blocks154 : List Block :=
+  [(7,p670,15,21), (7,p670,21,33), (7,p670,33,CaseBound), (7,p671,9,CaseBound), (7,p672,9,CaseBound), (7,p673,9,CaseBound), (7,p674,9,CaseBound), (7,p675,9,CaseBound), (7,p676,9,CaseBound), (7,p677,9,CaseBound), (7,p678,9,CaseBound), (8,p622,9,13)]
 
 private theorem group154 : BlocksClosed CaseBound blocks154 :=
   blocksF9_sound (K := 8192) (lg := 16) (by decide +kernel)
 
+private abbrev blocks160 : List Block :=
+  [(7,p683,9,CaseBound), (7,p684,9,CaseBound), (7,p685,9,CaseBound), (7,p686,9,CaseBound), (7,p687,9,CaseBound), (7,p688,9,CaseBound), (7,p689,9,CaseBound), (7,p690,9,CaseBound), (7,p691,9,CaseBound), (8,p679,9,13), (8,p679,13,17), (8,p679,17,CaseBound), (8,p692,5,7), (7,p693,9,11)]
+
 private theorem group160 : BlocksClosed CaseBound blocks160 :=
   blocksF9_sound (K := 8192) (lg := 16) (by decide +kernel)
+
+private abbrev blocks168 : List Block :=
+  [(8,p692,9,13), (8,p692,13,17), (8,p692,17,CaseBound), (8,p749,5,7)]
 
 private theorem group168 : BlocksClosed CaseBound blocks168 :=
   blocksF9_sound (K := 8192) (lg := 16) (by decide +kernel)
 
+private abbrev blocks173 : List Block :=
+  [(8,p749,9,13), (8,p749,13,17), (8,p749,17,CaseBound), (8,p761,5,7), (7,p762,9,CaseBound)]
+
 private theorem group173 : BlocksClosed CaseBound blocks173 :=
   blocksF9_sound (K := 8192) (lg := 16) (by decide +kernel)
+
+private abbrev blocks174 : List Block :=
+  [(7,p763,9,CaseBound), (7,p764,9,CaseBound), (7,p765,9,CaseBound), (7,p766,9,CaseBound), (7,p767,9,CaseBound), (7,p768,9,CaseBound), (7,p769,9,CaseBound), (7,p770,9,CaseBound), (7,p771,9,CaseBound), (8,p761,9,13), (8,p761,13,17), (8,p761,17,CaseBound), (8,p772,5,7)]
 
 private theorem group174 : BlocksClosed CaseBound blocks174 :=
   blocksF9_sound (K := 8192) (lg := 16) (by decide +kernel)
 
+private abbrev blocks175 : List Block :=
+  [(8,p772,7,9), (8,p772,9,13), (8,p772,13,17), (8,p772,17,CaseBound), (8,p773,5,7)]
+
 private theorem group175 : BlocksClosed CaseBound blocks175 :=
   blocksF9_sound (K := 8192) (lg := 16) (by decide +kernel)
 
+private abbrev blocks176 : List Block :=
+  [(8,p773,7,9), (8,p773,9,13), (8,p773,13,17), (8,p773,17,CaseBound), (8,p774,5,7), (8,p774,7,9), (8,p774,9,13), (8,p774,13,17), (8,p774,17,CaseBound), (8,p775,5,7), (8,p775,7,9), (8,p775,9,13), (8,p775,13,17), (8,p775,17,CaseBound), (8,p776,5,7), (8,p776,7,9), (8,p776,9,13), (8,p776,13,17), (8,p776,17,CaseBound), (8,p777,5,7), (8,p777,7,9), (8,p777,9,13), (8,p777,13,17), (8,p777,17,CaseBound), (8,p778,5,7), (8,p778,7,9), (8,p778,9,13), (8,p778,13,17), (8,p778,17,CaseBound), (8,p779,5,7), (8,p779,7,9), (8,p779,9,13), (8,p779,13,17), (8,p779,17,CaseBound), (8,p780,5,7), (8,p780,7,9), (8,p780,9,13), (8,p780,13,17), (8,p780,17,CaseBound), (8,p781,5,7)]
+
 private theorem group176 : BlocksClosed CaseBound blocks176 :=
   blocksF9_sound (K := 8192) (lg := 16) (by decide +kernel)
+
+private abbrev blocks177 : List Block :=
+  [(8,p781,7,9), (8,p781,9,13), (8,p781,13,17), (8,p781,17,CaseBound), (8,p782,5,7), (8,p782,7,9), (8,p782,9,13), (8,p782,13,17), (8,p782,17,CaseBound), (8,p783,5,7), (8,p783,7,9), (8,p783,9,13), (8,p783,13,17), (8,p783,17,CaseBound), (8,p784,5,7), (8,p784,7,9), (8,p784,9,13), (8,p784,13,17), (8,p784,17,CaseBound), (8,p785,5,7), (8,p785,7,9), (8,p785,9,13), (8,p785,13,17), (8,p785,17,CaseBound), (8,p786,5,7), (8,p786,7,9), (8,p786,9,13), (8,p786,13,17), (8,p786,17,CaseBound), (8,p787,5,7), (8,p787,7,9), (8,p787,9,13), (8,p787,13,17), (8,p787,17,CaseBound), (8,p788,5,7), (8,p788,7,9), (8,p788,9,13), (8,p788,13,17), (8,p788,17,CaseBound), (8,p789,5,CaseBound)]
 
 private theorem group177 : BlocksClosed CaseBound blocks177 :=
   blocksF9_sound (K := 8192) (lg := 16) (by decide +kernel)
@@ -6190,7 +6282,7 @@ open OddWeirdSubproblems
 
 
 theorem OMA.solution : OMA.R_Erdos470_erdos_470_variants_odd_weird_10_pow_21_R1_H1_R2_H3_R1_H4_R1.H3 := by
-  intro n hn ho ha hprim hc r s t tail hsort he1 he21 _ _ _
+  intro n hn ho ha hprim hc r s t tail hsort e he1 he21 _ _ _
   have hn0 : n ≠ 0 := ho.pos.ne'
   have hsh : primeCoordinates n = (3, n.factorization 3) :: ((11, n.factorization 11) :: (r, n.factorization r) :: (s, n.factorization s) :: (t, n.factorization t) :: tail.map (fun p => (p, n.factorization p))) := by
     simp only [primeCoordinates, hsort, List.map_cons]
